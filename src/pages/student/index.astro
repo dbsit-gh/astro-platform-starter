@@ -1,0 +1,10 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import StudentLookup from './_components/StudentLookup';
+---
+
+<Layout title="Student Lookup">
+    <h1 class="mb-4">Student Lookup</h1>
+    <p class="mb-8 text-lg text-gray-300">Enter a student ID to retrieve their record. Click Submit to save the current date and time to the game data field.</p>
+    <StudentLookup client:load />
+</Layout>
